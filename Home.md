@@ -7,7 +7,8 @@ We will also work with Owncloud and using a lokal network with password.
 * Camera module
 * PIR sensor
 
-## Connections
+## [Connections](https://github.com/LePetitNouveau/VogelNest/wiki/Connections)
+For this project the only thing we need to connect will be the PIR module, 
 
 # Installation
 
