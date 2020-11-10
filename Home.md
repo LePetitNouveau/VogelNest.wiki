@@ -14,7 +14,7 @@ For this project the only thing we need to connect will be the PIR module,
 
 ## The program
 
-## File sharing
+## [File sharing](https://github.com/LePetitNouveau/VogelNest/wiki/File-Sharing)
 Owncloud is a free storage system (if you use it in lokal) wich works very good and have a lott you can do with. you can make multiple account wich can or can not go to certain files in your storage system. That is why i used Owncloud.
 ## Wifi 
 We will be using Wifi and not Bluetooth or Lora or ... Because we can ! 
